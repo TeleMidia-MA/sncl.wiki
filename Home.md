@@ -1,6 +1,6 @@
 # Welcome to the sncl wiki!
 
-* [[Sncl Examples and Tutorials | Sncl-Examples]]
-* [[About Sncl]]
+* [[Exemplos e Tutoriais de sncl | Sncl-Examples]]
+* [[Sobre]]
 * [[To-Do]]
 
