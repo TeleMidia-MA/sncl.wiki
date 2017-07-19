@@ -1,1 +1,1 @@
-# About
+# More about the language
