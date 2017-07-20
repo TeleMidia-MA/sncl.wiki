@@ -1,5 +1,5 @@
 # Sidebar
-* ## [[Exemplos em Sncl | Sncl-Examples]]
+* ## [[Exemplos em Sncl | Exemplos-sncl]]
    * ### [[Primeiro João | Primeiro-João---Intro]]
       * [[Parte 1 | Primeiro-João-Parte-1]]
       * [[Parte 2 | Primeiro-João-Parte-2]]
