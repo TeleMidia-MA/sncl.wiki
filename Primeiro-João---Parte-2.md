@@ -81,7 +81,7 @@ media photo
 	explicitDur = "5s"
 end
 
-onBEgin animation do
+onBegin animation do
 	start choro
 		delay = "5s"
 	end
