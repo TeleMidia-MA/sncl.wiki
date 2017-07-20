@@ -24,7 +24,7 @@ end
 
 ``` Lua
 media animation
-   src = "media/animGar.mp4" region = screenReg
+   src = "media/animGar.mp4" rg = screenReg
    area segDrible
       begin = "12s"
    end
@@ -36,10 +36,10 @@ media choro
    src = "media/choro.mp4"
 end
 media drible
-   src = "media/drible.mp4" region = frameReg
+   src = "media/drible.mp4" rg = frameReg
 end
 media photo
-   src = "media/photo.png" region = frameReg
+   src = "media/photo.png" rg = frameReg
    explicitDur = "5s"
 end
 ```
