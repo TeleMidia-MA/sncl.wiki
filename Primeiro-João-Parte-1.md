@@ -78,6 +78,22 @@ media animation
    width = "100%" heigth = "100%"
    zIndex = "2"
 end
+media choro
+   src = "media/choro.mp4"
+end
+media drible
+   src = "media/drible.mp4"
+   left = "5%" top = "6.7%"
+   width = "18.5%" height = "18.5%"
+   zIndex = "3"
+end
+media photo
+   src = "media/photo.png"
+   left = "5%" top = "6.7%"
+   width = "18.5%" height = "18.5%"
+   zIndex = "3"
+   explicirDur = "5s"
+end
 ``` 
 
 ``` HTML
@@ -89,6 +105,22 @@ end
       <property name="width" value="100%"/>
       <property name="heigth" value="100%"/>
       <property name="zIndex" value="2"/>
+   </media>
+   <media id="choro" src="../media/choro.mp4"/>
+   <media id="drible" src="../media/drible.mp4">
+      <property name="left" value="5%"/>
+      <property name="top" value="6.7%"/>
+      <property name="width" value="18.5%"/>
+      <property name="heigth" value="18.5%"/>
+      <property name="zIndex" value="3"/>
+   </media>
+   <media id="photo" src="../media/photo.png">
+      <property name="left" value="5%"/>
+      <property name="top" value="6.7%"/>
+      <property name="width" value="18.5%"/>
+      <property name="heigth" value="18.5%"/>
+      <property name="zIndex" value="3"/>
+      <property name="explicitDur" value="5s"/>
    </media>
 </body>
 ```
