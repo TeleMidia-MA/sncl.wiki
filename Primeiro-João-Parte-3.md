@@ -56,11 +56,6 @@ end
 
 
 ``` Lua
-import causalConnBase.ncl
-```
-
-``` Lua
-import "causalConnBase.ncl"
 region screenReg
    width = "100%" height = "100%"
    zIndex = "2"
