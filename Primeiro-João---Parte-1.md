@@ -62,3 +62,33 @@ end
    <property name="zIndex" value="2"/>
 </media>
 ```
+
+# O elemento Port
+Ao iniciar uma aplicação, o player tem que saber qual mídia ele irá tocar inicialmente. Em NCL, esse elemento é um filho do \<body>, como em sNCL não há mais o elemento \<head> ou \<body>, o *port* pode ser em qualquer parte do documento, porém fora de qualquer elemento. Por exemplo, para começar pela mídia *animation*, o código em sNCL ficaria: 
+
+``` Lua
+port entry animation
+
+media animation
+   src = "media/animGar.mp4"
+   area segDrible
+      begin = "12s"
+   end
+   area segPhoto begin = "41s" end
+   width = "100%" heigth = "100%"
+   zIndex = "2"
+end
+``` 
+
+``` HTML
+<body>
+   <port id="entry" component="animation" />
+   <media id="animation" src="media/animGar.mp4">
+      <area id="segDrible" begin="12s"/>
+      <area id="segPhoto" begin="41s"/>
+      <property name="width" value="100%"/>
+      <property name="heigth" value="100%"/>
+      <property name="zIndex" value="2"/>
+   </media>
+</body>
+```
