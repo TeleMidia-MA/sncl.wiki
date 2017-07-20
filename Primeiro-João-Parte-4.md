@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Links e Regions
 
 ``` Lua
@@ -81,3 +82,6 @@ onSelection.RED icon do
    stop icon end
 end
 ```
+=======
+# O elemento Context
+>>>>>>> da571d7c3f1b8fdf4ed3a7d8ae2747c05f8bf755
