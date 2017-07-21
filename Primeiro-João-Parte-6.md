@@ -1,5 +1,115 @@
 # Reúso de Mídias
 
+``` Lua
+port entry animation
+
+region backgroundReg
+   width="100%" height="100%"
+   zIndex = "1"
+end
+region screenReg
+   width="100%" height="100%"
+   zIndex = "2"
+   region frameReg
+      left="5%" top="6.7%"
+      width="18.5%" height="18.5%" 
+      zIndex="3"
+   end
+   region iconReg
+      left="87.5%" top="11.7%"
+      width="8.45%" height="6.7%" 
+      zIndex="3"
+   end
+   region shoesReg
+      left="15%" top="60%" 
+      width="25%" height="25%"
+      zIndex="3"
+   end
+end
+
+media background
+   src = "media/background.png"
+   rg = backgroundReg
+end
+media animation
+   src = "media/animGar.mp4"
+   rg = regionDesc
+   area segDrible
+      begin = "12s"
+   end
+   area segPhoto
+      begin = "41s"
+   end
+   area segIcon
+      begin = "45s"
+      end = "51s"
+   end
+   bounds = "nil"
+end
+media choro
+   src = "media/choro.mp4"
+   rg = audioReg
+end
+media drible
+   src = "media/drible.mp4"
+   rg = dribleReg
+end
+media photo
+   src = "media/photo.png"
+   rg = photoReg
+   explicitDur = "5s"
+end
+context advert
+   media reusedAnimation
+      refer = animation.instSame
+      bounds = "nil"
+   end
+   media icon
+      src = "media/icon.png"
+      rg = iconReg
+   end
+   media shoes
+      src = "media/shoes.mp4"
+      rg = shoesReg
+      explicitDur = "6s"
+   end
+   onBegin reusedAnimation.segIcon do
+      start icon end
+   end
+   onSelection.RED icon do
+      start shoes end
+      set reusedAnimation.bound
+         var = "5%,6.67%,45%,45%"
+      end
+      stop icon end
+   end
+   onEnd shoes do
+      set reusedAnimation.bounds
+         var = "0,0,100%,100%"
+      end
+   end
+end
+
+onBegin animation do
+   start background end
+      delay = "5s"
+   end
+   start choro
+      delay = "5s"
+   end
+end
+onBegin animation.segDrible do
+   start drible
+end
+onBegin animation.segPhoto do
+   start photo
+end
+onEnd animation do
+   stop background end
+   stop choro end
+end
+```
+
 ``` HTML
 <ncl id="reuse" xmlns="http://www.ncl.org.br/NCL3.0/EDTVProfile">
    <head>
