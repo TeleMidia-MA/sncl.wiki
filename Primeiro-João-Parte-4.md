@@ -44,7 +44,7 @@ media animation
       begin = "45s"
       end = "51s"
    end
-   bounds
+   bounds = "nil"
 end
 media choro
    src = "media/choro.mp4"
