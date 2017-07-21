@@ -87,7 +87,8 @@ onBegin animation.segIcon do
    start icon end
 end
 onEnd animation do
-   stop background and choro end
+   stop background end
+   stop choro end
 end
 
 onSelection.RED icon do
