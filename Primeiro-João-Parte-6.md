@@ -33,7 +33,7 @@ media background
 end
 media animation
    src = "media/animGar.mp4"
-   rg = regionDesc
+   rg = screenReg
    area segDrible
       begin = "12s"
    end
