@@ -70,7 +70,10 @@ media shoes
 end
 
 onBegin animation do
-   start background and choro
+   start background end
+      delay = "5s"
+   end
+   start choro
       delay = "5s"
    end
 end
