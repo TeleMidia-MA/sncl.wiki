@@ -1,0 +1,1 @@
+# Múltiplos Dispositivos
