@@ -1,8 +1,8 @@
 # O elemento Region
 
 ``` HTML
-<head>
-   <regionBase> 
+ <head>
+    <regionBase> 
       <region id="screenReg" width="100%" height="100%" zIndex="2">
          <region id="frameReg" left="5%" top="6.7%" width="18.5%" height="18.5%" zIndex="3"/>
       </region>
