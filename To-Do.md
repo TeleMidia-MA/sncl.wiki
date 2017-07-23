@@ -22,7 +22,7 @@ onBegin media1 do
 end
 ```
 No momento, tá:
-```
+``` Lua
 onBegin media1 do
    start media2
       delay="5s"
@@ -36,3 +36,5 @@ end
 ## Refer
 
 ## Switch
+
+## Reúso de Propriedades de Mídias (???)
