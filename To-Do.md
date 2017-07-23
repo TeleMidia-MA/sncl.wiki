@@ -22,6 +22,7 @@ onBegin media1 do
 end
 ```
 No momento, tá:
+```
 onBegin media1 do
    start media2
       delay="5s"
