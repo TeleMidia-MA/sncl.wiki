@@ -21,6 +21,16 @@ onBegin media1 do
    end
 end
 ```
+No momento, tá:
+onBegin media1 do
+   start media2
+      delay="5s"
+   end
+   start media3
+      delay="5s"
+   end
+end
+```
 
 ## Refer
 
