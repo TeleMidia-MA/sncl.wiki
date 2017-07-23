@@ -1,6 +1,8 @@
 # Coisas que ainda faltam fazer
 
-##  Media Property sem Valor
+## Sei como fazer:
+
+###  Media Property sem Valor
 ```Lua
 media media1
    bounds
@@ -13,7 +15,7 @@ media media1
 end
 ```
 
-## Link Action com "and"
+### Link Action com "and"
 ``` Lua
 onBegin media1 do
    start media2 and media3 
@@ -33,10 +35,12 @@ onBegin media1 do
 end
 ```
 
-## Refer
+### Refer
 
-## Switch (???)
+## Ainda não sei como fazer
+
+### Switch (???)
 * Não sei como a sintaxe vai ser
 
-## Reúso de Propriedades de Mídias (???)
+### Reúso de Propriedades de Mídias (???)
 * Não sei como a sintaxe vai ser
