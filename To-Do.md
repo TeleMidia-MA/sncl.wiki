@@ -1,4 +1,4 @@
-# Some things that are still missing from the language
+# Coisas que ainda faltam fazer
 
 ##  Media Property sem Valor
 ```Lua
@@ -23,3 +23,5 @@ end
 ```
 
 ## Refer
+
+## Switch
