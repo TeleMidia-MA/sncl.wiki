@@ -35,8 +35,6 @@ onBegin media1 do
 end
 ```
 
-### Refer
-
 ## Ainda não sei como fazer
 
 ### Switch (???)
