@@ -35,6 +35,8 @@ onBegin media1 do
 end
 ```
 
+### Múltiplas RegionBase
+
 ## Ainda não sei como fazer
 
 ### Switch (???)
