@@ -65,7 +65,7 @@ media photo
 end
 context advert
    media reusedAnimation
-      refer = animation.instSame
+      instance = animation
       bounds = "nil"
    end
    media icon
