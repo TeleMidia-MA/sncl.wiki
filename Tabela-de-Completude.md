@@ -2,14 +2,16 @@
 
 ## Head Elements
 
-|Head Elements|   |   |
-|---          |---|---|
+|Head Elements|   |   |   |   |
+|---          |---|---|---|---|
 |importedDocumentBase|id       |
 |                    |importNCL|alias, documentURI|
 |ruleBase|id           |
-|        |importBase   |
-|        |compositeRule|
-|        |rule         |
+|        |importBase   |alias, documentURI, region, baseId|
+|        |compositeRule|id, operator |
+|        |             |compositeRule|
+|        |             |rule         |
+|        |rule         |id, var, comparator, value|
 |transitionBase|id        |
 |              |importBase|
 |              |transition|
