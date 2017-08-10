@@ -2,8 +2,8 @@
 
 ## Head Elements
 
-|Head Elements|   |   |   |   |
-|---          |---|---|---|---|
+|Head Elements|   |   |   |   |   |   |   |   |   |   |   |   |
+|---          |---|---|---|---|---|---|---|---|---|---|---|---|
 |**importedDocumentBase**  |Propriedades|id          |            ||
 |                      |Filhos      |**importNCL**   |Propriedades|alias, documentURI|
 |                      |            |            |            ||
@@ -32,16 +32,22 @@
 |              |            |                |            |**bindRule**         |Propriedades|constituent, rule|
 |              |            |                |            |**descriptor**       ||
 |              |            |                |            |                 ||
-|connectorBase|id             |
-|             |importBase     |
-|             |causalConnector|id|
-|             |               |connectorParam|
-|             |               |simpleCondition|
-|             |               |compoundCondition|
-|             |               |simpleAction|
-|             |               |compoundAction|
-|meta|name, content|
-|metadata|   |
+|**connectorBase**|Propriedades|id             |
+|             |Filhos      |**importBase**     |
+|             |            |**causalConnector**|Propriedades|id|
+|             |            |               |Filhos      |**connectorParam**   |Propriedades|name,type|
+|             |            |               |            |**simpleCondition**  |Propriedades|role, delay, eventType, key, transition, min, max, qualifier|
+|             |            |               |            |**compoundCondition**|Propriedades|operator, delay|
+|             |            |               |            |                 |Filhos      |**simpleCondition**|
+|             |            |               |            |                 |            |**compoundCondition**|
+|             |            |               |            |                 |            |**AssessmentStatement**|
+|             |            |               |            |                 |            |**compoundStatement**|
+|             |            |               |            |**simpleAction**     |Propriedades|role, delay, eventType, actionType, value, min, max, qualifier, repeat, repeatDelay, duration, by|
+|             |            |               |            |**compoundAction**   |Propriedades|operator, delay|
+|             |            |               |            |                 |Filhos      |**simpleAction**|
+|             |            |               |            |                 |            |**compoundAction**|
+|**meta**|Propriedades|name, content|
+|**metadata**|   |
 
 ## Body Elements
 |Body Elements|   |
