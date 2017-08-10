@@ -13,18 +13,28 @@
 |        |             |rule         |
 |        |rule         |id, var, comparator, value|
 |transitionBase|id        |
-|              |importBase|alias, documentURI, region, baseId|
-|              |transition|id, type, subtype, dur,<br\>startProgress, endProgress, direction,fadeColor, horzRepeat, vertRepeat,borderWidth, borderColor|
+|              |importBase||
+|              |transition|id, type, subtype, dur, startProgress, endProgress, direction, fadeColor, horzRepeat, vertRepeat, borderWidth, borderColor|
 |regionBase|id, device, region|
-|          |importBase        |
-|          |region            |
+|          |importBase        ||
+|          |region            |id, title, left, right, top, bottom, height, width, zIndex|
+|          |                  |region|
 |descriptorBase|id              |
-|              |importBase      |
-|              |descriptor      |
-|              |descriptorSwitch|
+|              |importBase      ||
+|              |descriptor      |id, player, explicitDur, region, freeze, moveLeft, moveRight, moveUp, moveDown, focusIndex, focusBorderColor, focusBorderWidth, focusBorderTransparency, focusSrc, focusSelSrc, selBorderColor, transIn, transOut|
+|              |                |descriptorParam|name, value|
+|              |descriptorSwitch|id|
+|              |                |defaultDescriptor|descriptor|
+|              |                |bindRule|constituent, rule|
+|              |                |descriptor|
 |connectorBase|id             |
 |             |importBase     |
-|             |causalConnector|
+|             |causalConnector|id|
+|             |               |connectorParam|
+|             |               |simpleCondition|
+|             |               |compoundCondition|
+|             |               |simpleAction|
+|             |               |compoundAction|
 |meta|name, content|
 |metadata|   |
 
