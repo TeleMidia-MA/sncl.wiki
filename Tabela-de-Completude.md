@@ -2,7 +2,7 @@
 
 ## Head Elements
 
-|                     |   |
+|Head Elements        |   |
 |---                  |---|
 |importedDocumentBase |   |
 |ruleBase             |   |
@@ -14,7 +14,7 @@
 |metadata             |   |
 
 ## Body Elements
-|   |   |
+|Body Elements|   |
 |---|---|
 |   |   |
 |   |   |
