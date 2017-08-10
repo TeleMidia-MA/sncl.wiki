@@ -2,10 +2,10 @@
 
 ## Head Elements
 
-|Head Elements|   |
-|---          |---|
+|Head Elements|   |   |
+|---          |---|---|
 |importedDocumentBase|id       |
-|                    |importNCL|
+|                    |importNCL|alias, documentURI|
 |ruleBase|id           |
 |        |importBase   |
 |        |compositeRule|
