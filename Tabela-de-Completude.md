@@ -4,10 +4,8 @@
 
 |Head Elements|   |   |   |   |
 |---          |---|---|---|---|
-|importedDocumentBase  |            |            ||
-||Propriedades         |id          |            ||
-||Filhos               |importNCL   |            ||
-||                     |            |Propriedades|alias, documentURI|
+|importedDocumentBase  |Propriedades|id          |            ||
+|                      |Filhos      |importNCL   |Propriedades|alias, documentURI|
 ||                     |            |            ||
 |ruleBase    |             |
 |Propriedades|id           |
