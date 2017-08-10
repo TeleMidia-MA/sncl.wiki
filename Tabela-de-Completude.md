@@ -5,26 +5,26 @@
 |Head Elements|   |   |   |   |
 |---          |---|---|---|---|
 |importedDocumentBase|id       |
-|                    |importNCL|alias, documentURI|
+|Filhos              |importNCL|alias, documentURI|
 |ruleBase|id           |
-|        |importBase   |alias, documentURI, region, baseId|
+|Filhos  |importBase   |alias, documentURI, region, baseId|
 |        |compositeRule|id, operator |
-|        |             |compositeRule|
+|        |Filhos       |compositeRule|
 |        |             |rule         |
 |        |rule         |id, var, comparator, value|
 |transitionBase|id        |
-|              |importBase||
+|Filhos        |importBase||
 |              |transition|id, type, subtype, dur, startProgress, endProgress, direction, fadeColor, horzRepeat, vertRepeat, borderWidth, borderColor|
 |regionBase|id, device, region|
-|          |importBase        ||
+|Filhos    |importBase        ||
 |          |region            |id, title, left, right, top, bottom, height, width, zIndex|
 |          |                  |region|
 |descriptorBase|id              |
-|              |importBase      ||
+|Filhos        |importBase      ||
 |              |descriptor      |id, player, explicitDur, region, freeze, moveLeft, moveRight, moveUp, moveDown, focusIndex, focusBorderColor, focusBorderWidth, focusBorderTransparency, focusSrc, focusSelSrc, selBorderColor, transIn, transOut|
-|              |                |descriptorParam|name, value|
+|              |Filhos          |descriptorParam|name, value|
 |              |descriptorSwitch|id|
-|              |                |defaultDescriptor|descriptor|
+|              |Filhos          |defaultDescriptor|descriptor|
 |              |                |bindRule|constituent, rule|
 |              |                |descriptor|
 |connectorBase|id             |
