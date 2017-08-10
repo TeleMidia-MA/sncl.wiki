@@ -14,10 +14,7 @@
 |        |rule         |id, var, comparator, value|
 |transitionBase|id        |
 |              |importBase|alias, documentURI, region, baseId|
-|              |transition|id, type, subtype, dur,\
-                startProgress, endProgress, direction,\
-                fadeColor, horzRepeat, vertRepeat,\
-                borderWidth, borderColor|
+|              |transition|id, type, subtype, dur,<br\>startProgress, endProgress, direction,<br\>fadeColor, horzRepeat, vertRepeat,<br\>borderWidth, borderColor|
 |regionBase|id, device, region|
 |          |importBase        |
 |          |region            |
