@@ -9,12 +9,15 @@
 |ruleBase|id           |
 |        |importBase   |alias, documentURI, region, baseId|
 |        |compositeRule|id, operator |
-|        |             |*compositeRule*|
-|        |             |*rule*         |
+|        |             |compositeRule|
+|        |             |rule         |
 |        |rule         |id, var, comparator, value|
 |transitionBase|id        |
-|              |importBase|
-|              |transition|
+|              |importBase|alias, documentURI, region, baseId|
+|              |transition|id, type, subtype, dur,\
+                startProgress, endProgress, direction,\
+                fadeColor, horzRepeat, vertRepeat,\
+                borderWidth, borderColor|
 |regionBase|id, device, region|
 |          |importBase        |
 |          |region            |
