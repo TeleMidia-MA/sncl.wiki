@@ -4,10 +4,10 @@
 
 |Head Elements|   |   |   |   |
 |---          |---|---|---|---|
-|importedDocumentBase|id       |
+|importedDocumentBase|_id_       |
 |                    |importNCL|alias, documentURI|
 |ruleBase|id           |
-|        |importBase   |alias, documentURI, region, baseId|
+|        |importBase   |_alias_, _documentURI_, _region_, _baseId_|
 |        |compositeRule|id, operator |
 |        |             |compositeRule|
 |        |             |rule         |
