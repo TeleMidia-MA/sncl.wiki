@@ -2,24 +2,28 @@
 
 ## Head Elements
 
-|importedDocumentBase |
-|ruleBase             |
-|transitionBase       |
-|regionBase           |
-|descriptorBase       |
-|connectorBase        |
-|meta                 |
-|metadata             |
+|                     |   |
+|---                  |---|
+|importedDocumentBase |   |
+|ruleBase             |   |
+|transitionBase       |   |
+|regionBase           |   |
+|descriptorBase       |   |
+|connectorBase        |   |
+|meta                 |   |
+|metadata             |   |
 
 ## Body Elements
-|
-|
-|
-|
-|
-|
-|
-|
-|
+|   |   |
+|---|---|
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
 
 
