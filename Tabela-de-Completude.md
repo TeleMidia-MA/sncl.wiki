@@ -2,16 +2,29 @@
 
 ## Head Elements
 
-|Head Elements        |   |
-|---                  |---|
-|importedDocumentBase |   |
-|ruleBase             |   |
-|transitionBase       |   |
-|regionBase           |   |
-|descriptorBase       |   |
-|connectorBase        |   |
-|meta                 |   |
-|metadata             |   |
+|Head Elements|   |
+|---          |---|
+|importedDocumentBase|id       |
+|                    |importNCL|
+|ruleBase|id           |
+|        |importBase   |
+|        |compositeRule|
+|        |rule         |
+|transitionBase|id        |
+|              |importBase|
+|              |transition|
+|regionBase|id, device, region|
+|          |importBase        |
+|          |region            |
+|descriptorBase|id              |
+|              |importBase      |
+|              |descriptor      |
+|              |descriptorSwitch|
+|connectorBase|id             |
+|             |importBase     |
+|             |causalConnector|
+|meta|name, content|
+|metadata|   |
 
 ## Body Elements
 |Body Elements|   |
