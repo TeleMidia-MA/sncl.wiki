@@ -4,14 +4,21 @@
 
 |Head Elements|   |   |   |   |
 |---          |---|---|---|---|
-|importedDocumentBase|id       |
-|Filhos              |importNCL|alias, documentURI|
-|ruleBase|id           |
-|Filhos  |importBase   |alias, documentURI, region, baseId|
-|        |compositeRule|id, operator |
-|        |Filhos       |compositeRule|
-|        |             |rule         |
-|        |rule         |id, var, comparator, value|
+|importedDocumentBase |            |                  |
+|Propriedades         |id          |                  |
+|Filhos               |            |                  |
+|                     |importNCL   |                  |
+|                     |Propriedades|alias, documentURI|
+|                     |            |                   |
+|ruleBase    |             |
+|Propriedades|id           |
+|Filhos      |importBase   |
+|            |Propriedades |alias, documentURI, region, baseId|
+|            |compositeRule|
+|            |rule         |
+
+
+
 |transitionBase|id        |
 |Filhos        |importBase||
 |              |transition|id, type, subtype, dur, startProgress, endProgress, direction, fadeColor, horzRepeat, vertRepeat, borderWidth, borderColor|
