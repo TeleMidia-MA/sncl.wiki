@@ -73,7 +73,7 @@
 
 |Link :large_blue_circle:     |   |   |
 |---      |---|---|
-|Atributos    |id, xconnector |
+|Atributos    |id:x: xconnector:x: |
 |Filhos       |linkParam, bind|
 |**linkParam**|Atributos      |name, value|
 |**bind**     |Atributos      |role, component, interface, descriptor|
