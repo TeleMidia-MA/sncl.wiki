@@ -25,7 +25,7 @@ Uma mídia pode ter atributos definidas dentro dela, que definem propriedades co
 ``` Lua
 media animation
    src = "media/animGar.mp4"
-   width = "100%" heigth = "100%"
+   width = "100%" height = "100%"
    zIndex = "2"
 end
 ```
@@ -34,7 +34,7 @@ O equivalente em HTML do código acima:
 ``` HTML
 <media id="animation" src="media/animGar.mp4">
    <property name="width" value="100%"/>
-   <property name="heigth" value="100%"/>
+   <property name="height" value="100%"/>
    <property name="zIndex" value="2"/>
 </media>
 ```
@@ -48,7 +48,7 @@ media animation
       begin = "12s"
    end
    area segPhoto begin = "41s" end
-   width = "100%" heigth = "100%"
+   width = "100%" height = "100%"
    zIndex = "2"
 end
 ``` 
@@ -58,7 +58,7 @@ end
    <area id="segDrible" begin="12s"/>
    <area id="segPhoto" begin="41s"/>
    <property name="width" value="100%"/>
-   <property name="heigth" value="100%"/>
+   <property name="height" value="100%"/>
    <property name="zIndex" value="2"/>
 </media>
 ```
@@ -75,7 +75,7 @@ media animation
       begin = "12s"
    end
    area segPhoto begin = "41s" end
-   width = "100%" heigth = "100%"
+   width = "100%" height = "100%"
    zIndex = "2"
 end
 media choro
@@ -103,7 +103,7 @@ end
       <area id="segDrible" begin="12s"/>
       <area id="segPhoto" begin="41s"/>
       <property name="width" value="100%"/>
-      <property name="heigth" value="100%"/>
+      <property name="height" value="100%"/>
       <property name="zIndex" value="2"/>
    </media>
    <media id="choro" src="../media/choro.mp4"/>
@@ -111,14 +111,14 @@ end
       <property name="left" value="5%"/>
       <property name="top" value="6.7%"/>
       <property name="width" value="18.5%"/>
-      <property name="heigth" value="18.5%"/>
+      <property name="height" value="18.5%"/>
       <property name="zIndex" value="3"/>
    </media>
    <media id="photo" src="../media/photo.png">
       <property name="left" value="5%"/>
       <property name="top" value="6.7%"/>
       <property name="width" value="18.5%"/>
-      <property name="heigth" value="18.5%"/>
+      <property name="height" value="18.5%"/>
       <property name="zIndex" value="3"/>
       <property name="explicitDur" value="5s"/>
    </media>
