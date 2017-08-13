@@ -57,7 +57,7 @@ media animation
 		begin = "41s"
 	end
 	width = "100%"
-	heigth = "100%"
+	height = "100%"
 	zIndex = "2"
 end
 media choro
@@ -68,7 +68,7 @@ media drible
 	top = "6.7%"
 	left = "5%"
 	width = "18.5%"
-	heigth = "18.5%"
+	height = "18.5%"
 	zIndex = "3"
 end
 media photo
@@ -76,7 +76,7 @@ media photo
 	left = "5%"
 	top = "6.7%"
 	width = "18.5%"
-	heigth = "18.5%"
+	height = "18.5%"
 	zIndex = "3"
 	explicitDur = "5s"
 end
