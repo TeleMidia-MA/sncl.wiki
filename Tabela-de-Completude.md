@@ -53,7 +53,7 @@
 |Context     |           |
 |---         |---        |
 |Propriedades||
-|Filhos      |media, link|
+|Filhos      |media, link, port, context|
 
 |Media       |    |
 |---         |--- |
