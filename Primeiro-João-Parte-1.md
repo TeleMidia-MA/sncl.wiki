@@ -92,7 +92,7 @@ media photo
    left = "5%" top = "6.7%"
    width = "18.5%" height = "18.5%"
    zIndex = "3"
-   explicirDur = "5s"
+   explicitDur = "5s"
 end
 ``` 
 
