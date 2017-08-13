@@ -52,13 +52,13 @@
 
 |Context :white_check_mark: |           |
 |---      |---        |
-|Atributos|                                                            |
-|Filhos   |port, property, media, context, link, switch, meta, metadata|
+|Atributos|id, refer                                                   |
+|Filhos   |port:white_check_mark:, property:white_check_mark:, media:white_check_mark:, context:white_check_mark:, link:white_check_mark:, switch:large_blue_circle:, meta:x:, metadata:x:|
 
 |Media :white_check_mark:   |    |   |
 |---      |--- |---|
 |Atributos|id, src, type, refer, instance, descriptor|
-|Filhos   |area, property|
+|Filhos   |area:white_check_mark:, property:white_check_mark:|
 |**area** :white_check_mark:|Propriedades  |id, coords, begin, end, beginText, endText, beginPosition, endPosition, first, last, label, clip|
 
 
