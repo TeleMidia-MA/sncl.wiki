@@ -60,17 +60,11 @@
 |Atributos|id, src, type, refer, instance, descriptor|
 |Filhos   |area, property|
 |**area** |Propriedades  |id, coords, begin, end, beginText, endText, beginPosition, endPosition, first, last, label, clip|
-|         |Filhos        |
 
-|Link        |
-|---         |
-|Propriedades|
-|Filhos      |
 
 |Port     |                        |
 |---      |---                     |
 |Atributos|id, component, interface|
-|Filhos   |                        |
 
 |Property |   |
 |---      |---|
