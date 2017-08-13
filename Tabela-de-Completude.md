@@ -71,11 +71,11 @@
 |Atributos|name, value, externable| 
 |Filhos   |                       |
 
-|Link     |   |   |
+|Link :large_blue_circle:     |   |   |
 |---      |---|---|
 |Atributos    |id, xconnector |
 |Filhos       |linkParam, bind|
 |**linkParam**|Atributos      |name, value|
 |**bind**     |Atributos      |role, component, interface, descriptor|
 |             |Filhos         |**bindParam**|
-|**bind:white_check_mark:Param**|Atributos|name, value|
+|**bindParam**|Atributos|name, value|
