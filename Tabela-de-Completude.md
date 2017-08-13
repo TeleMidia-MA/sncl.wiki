@@ -9,30 +9,30 @@
 ## Head Elements
 |importedDocumentBase    |            |                  |
 |---                     |---         |---               |
-|Propriedades            |id          |                  |
+|Atributos            |id          |                  |
 |Filhos                  |importNCL   |                  |
-|**importNCL**           |Propriedades|alias, documentURI|
+|**importNCL**           |Atributos|alias, documentURI|
 
 |ruleBase     |            |                                  |
 |---          |---         |---                               |
-|Propriedades |id          |                                  |
+|Atributos |id          |                                  |
 |Filhos       |importBase, compositeRule, rule                |
-|**importBase**   |Propriedades|alias, documentURI, region, baseId|
-|**compositeRule**|Propriedades|id, operator                      |
+|**importBase**   |Atributos|alias, documentURI, region, baseId|
+|**compositeRule**|Atributos|id, operator                      |
 |             |Filhos      |compositeRule, rule               |
-|**rule**         |Propriedades|id, var, comparator, value        |
+|**rule**         |Atributos|id, var, comparator, value        |
 
 |transitionBase|                      |   |
 |---           |---                   |---|
-|Propriedades  |id                    |   |
+|Atributos  |id                    |   |
 |Filhos        |transition, importBase|   |
-|**transition**|Propriedades|id, type, subtype, dur, startProgress, endProgress, direction, fadeColor, horzRepeat, vertRepeat, borderWidth, borderColor|
+|**transition**|Atributos|id, type, subtype, dur, startProgress, endProgress, direction, fadeColor, horzRepeat, vertRepeat, borderWidth, borderColor|
 
 |regionBase  |                        |                                                          |
 |---         |---                     |---                                                       |
-|Propriedades|id, device, region      |                                                          |
+|Atributos|id, device, region      |                                                          |
 |Filhos      |importBase, rule, region|                                                          |
-|**region**:white_check_mark:|Propriedades            |id, title, left, right, top, bottom, height, width, zIndex|
+|**region**:white_check_mark:|Atributos            |id, title, left, right, top, bottom, height, width, zIndex|
 |            |Filhos                  |region                                                    |
 
 |descriptorBase:x:|
@@ -59,7 +59,7 @@
 |---      |--- |---|
 |Atributos|id, src, type, refer, instance, descriptor|
 |Filhos   |area:white_check_mark:, property:white_check_mark:|
-|**area** :white_check_mark:|Propriedades  |id, coords, begin, end, beginText, endText, beginPosition, endPosition, first, last, label, clip|
+|**area** :white_check_mark:|Atributos  |id, coords, begin, end, beginText, endText, beginPosition, endPosition, first, last, label, clip|
 
 
 |Port :white_check_mark:     |                        |
