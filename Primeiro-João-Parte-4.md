@@ -48,15 +48,14 @@ media animation
 end
 media choro
    src = "media/choro.mp4"
-   rg = audioReg
 end
 media drible
    src = "media/drible.mp4"
-   rg = dribleReg
+   rg = frameReg
 end
 media photo
    src = "media/photo.png"
-   rg = photoReg
+   rg = frameReg
    explicitDur = "5s"
 end
 media icon
@@ -70,7 +69,7 @@ media shoes
 end
 
 onBegin animation do
-   start background end
+   start background
       delay = "5s"
    end
    start choro
@@ -78,10 +77,10 @@ onBegin animation do
    end
 end
 onBegin animation.segDrible do
-   start drible
+   start drible end
 end
 onBegin animation.segPhoto do
-   start photo
+   start photo end
 end
 onBegin animation.segIcon do
    start icon end
