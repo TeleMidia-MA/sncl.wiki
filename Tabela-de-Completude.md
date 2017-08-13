@@ -50,33 +50,38 @@
 
 ## Body Elements
 
-|Context     |           |
-|---         |---        |
-|Propriedades||
-|Filhos      |media, link, port, context|
+|Context  |           |
+|---      |---        |
+|Atributos|                                                            |
+|Filhos   |port, property, media, context, link, switch, meta, metadata|
 
-|Media       |    |
-|---         |--- |
-|Propriedades|    |
-|Filhos      |area|
-|**area**    |Propriedades|
-|            |Filhos      |
+|Media    |    |
+|---      |--- |
+|Atributos|id, src, type, refer, instance, descriptor|
+|Filhos   |area, property|
+|**area** |Propriedades  |id, coords, begin, end, beginText, endText, beginPosition, endPosition, first, last, label, clip|
+|         |Filhos        |
 
 |Link        |
 |---         |
 |Propriedades|
 |Filhos      |
 
-|   |
-|---         |
-|Propriedades|
-|Filhos      |
+|Port     |                        |
+|---      |---                     |
+|Atributos|id, component, interface|
+|Filhos   |                        |
 
-|   |
-|---         |
-|Propriedades|
-|Filhos      |
+|Property |   |
+|---      |---|
+|Atributos|name, value, externable| 
+|Filhos   |                       |
 
-|   |
-|---|
-|   |
+|Link     |   |   |
+|---      |---|---|
+|Atributos    |id, xconnector |
+|Filhos       |linkParam, bind|
+|**linkParam**|Atributos      |name, value|
+|**bind**     |Atributos      |role, component, interface, descriptor|
+|             |Filhos         |**bindParam**|
+|**bindParam**|Atributos|name, value|
