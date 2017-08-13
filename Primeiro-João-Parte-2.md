@@ -50,7 +50,7 @@ port entry animation
 
 media animation
 	src = "media/animgar.mp4"
-	area segdrible
+	area segDrible
 		begin = "12s"
 	end
 	area segPhoto
