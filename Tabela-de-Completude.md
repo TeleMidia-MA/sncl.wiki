@@ -50,19 +50,19 @@
 
 ## Body Elements
 
-|Context  |           |
+|Context :white_check_mark: |           |
 |---      |---        |
 |Atributos|                                                            |
 |Filhos   |port, property, media, context, link, switch, meta, metadata|
 
-|Media    |    |
-|---      |--- |
+|Media :white_check_mark:   |    |   |
+|---      |--- |---|
 |Atributos|id, src, type, refer, instance, descriptor|
 |Filhos   |area, property|
-|**area** |Propriedades  |id, coords, begin, end, beginText, endText, beginPosition, endPosition, first, last, label, clip|
+|**area** :white_check_mark:|Propriedades  |id, coords, begin, end, beginText, endText, beginPosition, endPosition, first, last, label, clip|
 
 
-|Port     |                        |
+|Port :white_check_mark:     |                        |
 |---      |---                     |
 |Atributos|id, component, interface|
 
@@ -78,4 +78,4 @@
 |**linkParam**|Atributos      |name, value|
 |**bind**     |Atributos      |role, component, interface, descriptor|
 |             |Filhos         |**bindParam**|
-|**bindParam**|Atributos|name, value|
+|**bind:white_check_mark:Param**|Atributos|name, value|
