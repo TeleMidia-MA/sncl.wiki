@@ -31,7 +31,7 @@
 |regionBase  |                        |                                                          |
 |---         |---                     |---                                                       |
 |Atributos|id, device, region      |                                                          |
-|Filhos      |importBase, rule, region|                                                          |
+|Filhos      |importBase, region|                                                          |
 |**region**:white_check_mark:|Atributos            |id, title, left, right, top, bottom, height, width, zIndex|
 |            |Filhos                  |region                                                    |
 
