@@ -1,4 +1,4 @@
-# Gramática da linguagem em BNF
+# Gramática da linguagem em EBNF
 
 * **Letras** := [a-z][A-Z]
 * **Numeros** := [0-9]
