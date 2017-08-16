@@ -1,31 +1,34 @@
 # Gramática da linguagem em EBNF
 
 
-* **Start** = {\<Media> | \<Port> | \<Context> | \<Region>};
+* **Start** = **Media** | **Port** | **Context** | **Region**};
 * **Letras** = "a" | "b" | "c" | ... | "z" | "A" | "B" | "C" | ... | "Z";
 * **Numeros** = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
 * Simbolos** = "@" | "_" | "/" | "." | "%" | "," | "-";
-* **AlphaNumeric** = Letras | Numeros | Simbolos;
+* **AlphaNumeric** = **Letras** | **Numeros** | **Simbolos**;
 
-* **String** = '"' AlphaNumeric '"';
-* **Property** = AlphaNumeric "=" String;
-* **Port** = "port" AlphaNumeric AlphaNumeric;
-* **Refer** = "refer" "=" AlphaNumeric;
+***
 
-* **Region** = RegionId {Region | Property} "end";
-* **RegionId** = "region" AlphaNumeric*;
+* **String** = '"' **AlphaNumeric** '"';
+* **Property** = **AlphaNumeric** "=" **String**;
+* **Refer** = "refer" "=" **AlphaNumeric**;
 
-* **Media** = MediaId {Area | Refer | Property} "end";
-* **MediaId** = "media" AlphaNumeric;
+* **Port** = "port" **AlphaNumeric** **AlphaNumeric**;
 
-* **Area** = AreaId {Property} "end";
-* **AreaId** = "area" AlphaNumeric;
+* **Region** = **RegionId** {**Region** | **Property**} "end";
+* **RegionId** = "region" **AlphaNumeric**;
 
-* **Context** = ContextId {Port | Property | Media | Context | Link} "end";
-* **ContextId** = "context" AlphaNumeric;
+* **Media** = **MediaId** {**Area** | **Refer** | **Property**} "end";
+* **MediaId** = "media" **AlphaNumeric**;
 
-* **Link** = LinkCondition {Action} "end";
-* **LinkCondition** = AlphaNumeric AlphaNumeric {and | do};
-* **Action** = ActionMedia ActionParam "end";
-* **ActionMedia** = AlphaNumeric AlphaNumeric;
-* **ActionParam** = AlphaNumeric "=" String;
+* **Area** = **AreaId** {**Property**} "end";
+* **AreaId** = "area" **AlphaNumeric**;
+
+* **Context** = **ContextId** {**Port** | **Property** | **Media** | **Context** | **Link**} "end";
+* **ContextId** = "context" **AlphaNumeric**;
+
+* **Link** = **LinkCondition** {**Action**} "end";
+* **LinkCondition** = **AlphaNumeric** **AlphaNumeric** {and | do};
+* **Action** = **ActionMedia** **ActionParam** "end";
+* **ActionMedia** = **AlphaNumeric** **AlphaNumeric**;
+* **ActionParam** = **AlphaNumeric** "=" **String**;
