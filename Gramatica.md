@@ -2,9 +2,9 @@
 
 
 * **Start** := (\<Media> | \<Port> | \<Context> | \<Region>)
-* **Letras** := [a-z][A-Z]
-* **Numeros** := [0-9]
-* **Simbolos** := @_/.%,-
+* **Letras** := a | b | c | ... | z | A | B | C | ... | Z
+* **Numeros** := 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 
+*Simbolos** := @ | _ | / | . | % | , | -
 * **AlphaNumeric** := (\<Letras> | \<Numeros> | \<Simbolos>)
 
 * **String** := " \<AlphaNumeric> "
