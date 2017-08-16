@@ -40,8 +40,8 @@
 
 ***
 
-* **Link** = **LinkCondition** {**Action**} "end";
-* **LinkCondition** = **AlphaNumeric** **AlphaNumeric** {and | do};
+* **Link** = {**LinkCondition**} "do" {**Action**} "end";
+* **LinkCondition** = **AlphaNumeric** **AlphaNumeric** ["and"] ;
 * **Action** = **ActionMedia** **ActionParam** "end";
 * **ActionMedia** = **AlphaNumeric** **AlphaNumeric**;
 * **ActionParam** = **AlphaNumeric** "=" **String**;
