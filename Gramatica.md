@@ -1,7 +1,7 @@
 # Gramática da linguagem em EBNF
 
 
-* **Start** = {**Media** | **Port** | **Context** | **Region**};
+* **Start** = {**Media** | **Port** | **Context** | **Region** | **Link**};
 
 ***
 
