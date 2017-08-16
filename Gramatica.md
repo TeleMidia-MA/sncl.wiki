@@ -1,5 +1,7 @@
 # Gramática da linguagem em EBNF
 
+
+* **Start** := (\<Media> | \<Port> | \<Context> | \<Region>)
 * **Letras** := [a-z][A-Z]
 * **Numeros** := [0-9]
 * **Simbolos** := @_/.%,-
