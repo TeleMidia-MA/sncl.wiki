@@ -8,40 +8,39 @@
 * **Letras** = "a" | "b" | "c" | ... | "z" | "A" | "B" | "C" | ... | "Z";
 * **Numeros** = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
 * **Simbolos** = "@" | "_" | "/" | "." | "%" | "," | "-";
-* **AlphaNumeric** = **Letras** | **Numeros** | **Simbolos**;
+* **AlphaNumeric** = {**Letras** | **Numeros**};
+* **AlphaNumericSymbols** = {**Letras** | **Numeros** | **Simbolos**};
 
 ***
 
 * **String** = '"' **AlphaNumeric** '"';
 * **Property** = **AlphaNumeric** "=" **String**;
 * **Refer** = "refer" "=" **AlphaNumeric**;
+***
 
 * **Port** = "port" **AlphaNumeric** **AlphaNumeric**;
 
 ***
 
-* **Region** = **RegionId** {**Region** | **Property**} "end";
-* **RegionId** = "region" **AlphaNumeric**;
+* **Region** = "region" **AlphaNumeric** {**Region** | **Property**} "end";
 
 ***
 
-* **Media** = **MediaId** {**Area** | **Refer** | **Property**} "end";
-* **MediaId** = "media" **AlphaNumeric**;
+* **Media** = "media" **AlphaNumeric** {**Area** | **Refer** | **Property**} "end";
 
 ***
 
-* **Area** = **AreaId** {**Property**} "end";
-* **AreaId** = "area" **AlphaNumeric**;
+* **Area** = "area" **AlphaNumeric** {**Property**} "end";
 
 ***
 
-* **Context** = **ContextId** {**Port** | **Property** | **Media** | **Context** | **Link**} "end";
-* **ContextId** = "context" **AlphaNumeric**;
+* **Context** = "context" **AlphaNumeric** {**Port** | **Property** | **Media** | **Context** | **Link**} "end";
 
 ***
 
-* **Link** = {**LinkCondition**} "do" {**Action**} "end";
-* **LinkCondition** = **AlphaNumeric** **AlphaNumeric** ["and"] ;
+* **Link** = {*Condition**} {**Action**} "end";
+* **Condition** = **AlphaNumeric** **AlphaNumeric** ("and" | "do");
+
 * **Action** = **ActionMedia** **ActionParam** "end";
 * **ActionMedia** = **AlphaNumeric** **AlphaNumeric**;
 * **ActionParam** = **AlphaNumeric** "=" **String**;
