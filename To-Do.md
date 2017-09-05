@@ -41,6 +41,3 @@ end
 
 ### Switch (???)
 * Não sei como a sintaxe vai ser
-
-### Reúso de Propriedades de Mídias (???)
-* Não sei como a sintaxe vai ser
