@@ -1,5 +1,5 @@
 
-* During
+## During
 * Finishes
 * Overlaps
 * Starts
