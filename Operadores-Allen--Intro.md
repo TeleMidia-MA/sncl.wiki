@@ -1,7 +1,7 @@
 
-* [[ During ]]
-* [[ Finishes ]]
-* [[ Overlaps ]]
-* [[ Starts ]]
-* [[ Meets ]]
-* [[ Precedes ]]
+* During
+* Finishes
+* Overlaps
+* Starts
+* Meets
+* Precedes
