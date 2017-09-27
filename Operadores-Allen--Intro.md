@@ -10,8 +10,8 @@
 ## 6 - Overlapped By
 
 ---
-## 7 - Finished
-## 8 - By Finishes
+## 7 - Finished By
+## 8 - Finishes
 
 ---
 ## 9 - Contains
