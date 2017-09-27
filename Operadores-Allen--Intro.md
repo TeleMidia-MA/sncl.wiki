@@ -1,10 +1,8 @@
 ## 1 - Precedes
-A ---
-B     ---
+
 
 ## 2 - Preceded By
-A ---
-B    ---
+---
 
 ## 3 - Meets 
 
