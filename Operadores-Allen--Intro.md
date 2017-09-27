@@ -17,9 +17,11 @@ macro meets (A, B)
 end
 
 media media1
+   src: "media2.mp4"
 end
 
 media media2
+   src: "media2.mp4"
 end
 
 meets (media1, media2)
@@ -37,6 +39,21 @@ A media1 sobrepõe a media2
 A media1 começa a media2, ou a media2 é começada pela media1.
 
 ```
+macro starts (A, B)
+   onBegin A do
+      start B end
+   end
+end
+
+media media1
+   src: "media1.mp4"
+end
+
+media media2
+   src: "media2.mp4"
+end
+
+starts (media1, media2)
 ```
 
 ### During e Contains
