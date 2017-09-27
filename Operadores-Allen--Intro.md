@@ -2,20 +2,26 @@
 
 A media1 acontece antes da media2, ou a media2 é precedida pela media1.
 
-* Meets e Met By
+### Meets e Met By
+
 A media1 encontra a media2
 
-* Overlaps e Overlapped By
+### Overlaps e Overlapped By
+
 A media1 sobrepõe a media2
 
-* Starts e Started By
+### Starts e Started By
+
 A media1 começa a media2, ou a media2 é começada pela media1.
 
-* During e Contais
+### During e Contains
+
 A media1 acontece durante a media2, ou a media2 contém a media1.
 
-* Finishes e Finished By
+### Finishes e Finished By
+
 A media1 acaba a media 2, ou a media2 é acabada pela media1.
 
-* Equals
+### Equals
+
 A duração de ambas as mídias são iguais.
