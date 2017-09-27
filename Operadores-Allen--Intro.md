@@ -1,7 +1,25 @@
-## 1 - Precedes e 
-## 2 - Meets e Met By
-## 3 - Overlaps e Oberlapped By
-## 4 - Finished e By Finishes
-## 5 - Contains e During
-## 6 - Starts e Started By
-## 7 - Equals
+## 1 - Precedes
+
+## 2 - Preceded By
+
+## 3 - Meets 
+
+## 4 - Met By
+
+## 5 - Overlaps
+
+## 6 - Overlapped By
+
+## 7 - Finished
+
+## 8 - By Finishes
+
+## 9 - Contains
+
+## 10 - During
+
+## 11 - Starts
+
+## 12 - Started By
+
+## 13 - Equals
