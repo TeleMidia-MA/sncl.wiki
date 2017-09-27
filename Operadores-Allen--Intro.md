@@ -9,7 +9,7 @@ A media1 acontece antes da media2, ou a media2 é precedida pela media1.
 
 A media1 encontra a media2
 
-```
+``` Lua
 macro meets (A, B)
    onEnd A do
       start B
