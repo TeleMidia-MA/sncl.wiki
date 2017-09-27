@@ -1,5 +1,4 @@
-* Precedes e Preceded By
-
+### Precedes e Preceded By
 
 A media1 acontece antes da media2, ou a media2 é precedida pela media1.
 
