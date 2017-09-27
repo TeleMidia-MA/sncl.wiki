@@ -2,9 +2,9 @@
 
 A media1 acontece antes da media2, ou a media2 é precedida pela media1.
 
-´´´ C
+` C
 #include 
-´´´
+`
 
 ### Meets e Met By
 
