@@ -9,7 +9,7 @@ A media1 acontece antes da media2, ou a media2 é precedida pela media1.
 
 A media1 encontra a media2
 
-`
+```
 macro meets (A, B)
    onEnd A do
       start B
@@ -23,7 +23,7 @@ media media2
 end
 
 meets (media1, media2)
-`
+```
 
 ### Overlaps e Overlapped By
 
