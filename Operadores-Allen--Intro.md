@@ -1,25 +1,13 @@
-## 1 - Precedes
-## 2 - Preceded By
+## Precedes e Preceded By
 
----
-## 3 - Meets 
-## 4 - Met By
+## Meets e Met By
 
----
-## 5 - Overlaps
-## 6 - Overlapped By
+## Overlaps e Overlapped By
 
----
-## 7 - Finished By
-## 8 - Finishes
+## Finished By e Finishes
 
----
-## 9 - Contains
-## 10 - During
+## Contains e During
 
----
-## 11 - Starts
-## 12 - Started By
+## Starts e Started By
 
----
-## 13 - Equals
+## Equals
