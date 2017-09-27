@@ -3,6 +3,23 @@
 A media1 acontece antes da media2, ou a media2 é precedida pela media1.
 
 ```
+macro precedes (A, B, delay)
+   onBegin A do
+      start B
+         delay: delay
+      end
+   end
+end
+
+media media1
+   src: "media2.mp4"
+end
+
+media media2
+   src: "media2.mp4"
+end
+
+precedes(media1, media2)
 ```
 
 ### Meets e Met By
