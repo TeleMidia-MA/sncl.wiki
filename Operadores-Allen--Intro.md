@@ -1,7 +1,6 @@
-
 ## During
-* Finishes
-* Overlaps
-* Starts
-* Meets
-* Precedes
+## Finishes
+## Overlaps
+## Starts
+## Meets
+## Precedes
