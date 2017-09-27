@@ -1,4 +1,5 @@
 ## Precedes e Preceded By
+A media1 acontece antes da media2
 
 ## Meets e Met By
 
