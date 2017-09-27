@@ -12,7 +12,7 @@ A media1 encontra a media2
 ``` 
 macro meets (A, B)
    onEnd A do
-      start B
+      start B end
    end
 end
 
@@ -68,6 +68,21 @@ A media1 acontece durante a media2, ou a media2 contém a media1.
 A media1 acaba a media 2, ou a media2 é acabada pela media1.
 
 ```
+macro finishes (A, B)
+   onEnd A do
+      stop B end
+   end
+end
+
+media media1
+   src: "media1.mp4"
+end
+
+media media2
+   src: "media2.mp4"
+end
+
+finishes (media1, media2)
 ```
 
 ### Equals
@@ -75,4 +90,22 @@ A media1 acaba a media 2, ou a media2 é acabada pela media1.
 A duração de ambas as mídias são iguais.
 
 ```
+macro equals (A, B)
+   onBegin A do
+      start B end
+   end
+   onEnd A do
+      stop B end
+   end
+end
+
+media media1
+   src: "media1.mp4"
+end
+
+media media2
+   src: "media2.mp4"
+end
+
+equals (media1, media2)
 ```
