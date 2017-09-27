@@ -1,7 +1,7 @@
-## 1) Precedes Preceded By
-## Meets Met By
-## Overlaps Oberlapped By
-## Finished By Finishes
-## Contains During
-## Starts Started By
-## Equals
+## 1- Precedes Preceded By
+## 2- Meets Met By
+## 3- Overlaps Oberlapped By
+## 4- Finished By Finishes
+## 5- Contains During
+## 6- Starts Started By
+## 7- Equals
