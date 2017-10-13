@@ -1,7 +1,6 @@
 # O elemento Link
 
-Relacionamentos causais entre mídia em NCL são definidos pelo elemento \<link>, que é declarado dentro do elemento \<body>. Porém necessita-se do modelo do elemento, o \<causalConnector>, declarado dentro do \<head>.
-O código abaixo define um \<link>, que, ao começar a mídia "animation" inicia-se a mídia "choro" depois de 5s.
+Em NCL, relacionamentos causais entre mídias são definidos pelo elemento \<link>, que é declarado dentro do elemento \<body>.  Um \<link>, porém, é apenas uma instância de uma relação, definida pelo elemento \<causalConnector>, declarado dentro do \<head>.  O código abaixo exemplifica um \<link> que informa: que ao começar a mídia "animation", a mídia "choro" deve ser iniciada depois de 5s.
 
 ``` HTML
 <body>
@@ -14,7 +13,7 @@ O código abaixo define um \<link>, que, ao começar a mídia "animation" inicia
 </body>
 ```
 
-O connector do \<link> acima é definido da seguinte maneira:
+Um exemplo de connector para o \<link> acima é:
 
 ``` HTML
 <head>
@@ -28,9 +27,9 @@ O connector do \<link> acima é definido da seguinte maneira:
 </head>
 ```
 
-Como dito, sNCL não faz a separação entre elementos filhos do head e filhos do body. E por ser uma Linguagem de Domínio Específico, informações sobre o domínio, nesse caso aplicações hipermídias baseadas no modelo NCM, estão implícitas na estrutura da linguagem. Por isso, o elemento \<connectorBase> e seus filhos, os \<causauConnector>s são removidos da linguagem, restando somente o elemento \<link>, isso se deve ao fato de que a linguagem infere o connector e o produz a partir das informações providas no *link*.
+Como dito, sNCL não faz a separação entre elementos filhos do head e filhos do body.  Além disso, o elemento \<connectorBase> e seus filhos, os \<causauConnector>s são removidos da linguagem, restando somente o elemento \<link>.  Isso se deve ao fato de que a linguagem infere o connector e o produz a partir das informações providas no *link*.
 
-O \<link> acima em NCL fica da seguinte maneira em sNCL:
+O \<link> acima pode ser escrito em sNCL como:
 
 ``` Lua
 onBegin animation do
