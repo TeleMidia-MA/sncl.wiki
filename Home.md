@@ -8,7 +8,7 @@
   * ...
 * **Exemplos usando sNCL**
   * [[Primeiro João | Primeiro-João---Intro]]
-  * [[Operadores de Allen (macros)| Operadores-de-Allen]]
+  * [[Operadores de Allen (usando macros)| Operadores-de-Allen]]
 * [[Sobre]]
 * [[To-Do]]
 * [[NCL x sNCL (Tabela de Completude) | Tabela de Completude]]
