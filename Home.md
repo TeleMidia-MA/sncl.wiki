@@ -1,11 +1,11 @@
 # Welcome to the sncl wiki!
 
-* sNCL Tutorial
+* **sNCL Tutorial**
   * [[Exemplo 1: Olá mundo]]
   * [[Exemplo 2: Sincronizando um vídeo e uma imagem]]
   * [[Exemplo 3: Apresentando um vídeo em loop]]
   * ...
-* [[Exemplos completos]] usando sNCL
+* **Exemplos completos usando sNCL**
   * [[Primeiro João | Primeiro-João---Intro]]
   * [[Operadores de Allen (macros)| Operadores-de-Allen]]
 * [[Sobre]]
