@@ -5,12 +5,12 @@ O código abaixo define um \<link>, que, ao começar a mídia "animation" inicia
 
 ``` HTML
 <body>
-   <link id="lMusic" xconnector="onBeginStart_delay">
-      <bind role="onBegin" component="animation"/>
-      <bind role="start" component="choro">
-         <bindParam name="delay" value="5s"/>
-      </bind>
-   </link>
+  <link id="lMusic" xconnector="onBeginStart_delay">
+    <bind role="onBegin" component="animation"/>
+    <bind role="start" component="choro">
+      <bindParam name="delay" value="5s"/>
+    </bind>
+  </link>
 </body>
 ```
 
@@ -18,13 +18,13 @@ O connector do \<link> acima é definido da seguinte maneira:
 
 ``` HTML
 <head>
-   <connectorBase>
-      <causalConnector id="onBeginStart_delay">
-         <connectorParam name="delay"/>
-         <simpleCondition role="onBegin"/>
-         <simpleAction role="start" delay="$delay" max="unbounded" qualifier="par"/>
-      </causalConnector>
-   </connectorBase>
+  <connectorBase>
+    <causalConnector id="onBeginStart_delay">
+      <connectorParam name="delay"/>
+      <simpleCondition role="onBegin"/>
+      <simpleAction role="start" delay="$delay" max="unbounded" qualifier="par"/>
+    </causalConnector>
+  </connectorBase>
 </head>
 ```
 
@@ -34,9 +34,7 @@ O \<link> acima em NCL fica da seguinte maneira em sNCL:
 
 ``` Lua
 onBegin animation do
-   start choro
-      delay = "5s"
-   end
+  start choro delay = "5s" end
 end
 ```
 
@@ -49,48 +47,42 @@ Nossa aplicação agora está assim:
 port entry animation
 
 media animation
-	src = "media/animgar.mp4"
-	area segDrible
-		begin = "12s"
-	end
-	area segPhoto
-		begin = "41s"
-	end
-	width = "100%"
-	height = "100%"
-	zIndex = "2"
+  src = "media/animgar.mp4"
+  width = "100%"
+  height = "100%"
+  zIndex = "2"
+  area segDrible begin = "12s" end
+  area segPhoto begin = "41s" end
 end
 media choro
-	src = "media/choro.mp4"
+  src = "media/choro.mp4"
 end
 media drible
-	src = "media/drible.mp4"
-	top = "6.7%"
-	left = "5%"
-	width = "18.5%"
-	height = "18.5%"
-	zIndex = "3"
+  src = "media/drible.mp4"
+  top = "6.7%"
+  left = "5%"
+  width = "18.5%"
+  height = "18.5%"
+  zIndex = "3"
 end
 media photo
-	src = "media/photo.png"
-	left = "5%"
-	top = "6.7%"
-	width = "18.5%"
-	height = "18.5%"
-	zIndex = "3"
-	explicitDur = "5s"
+  src = "media/photo.png"
+  left = "5%"
+  top = "6.7%"
+  width = "18.5%"
+  height = "18.5%"
+  zIndex = "3"
+  explicitDur = "5s"
 end
 
 onBegin animation do
-	start choro
-		delay = "5s"
-	end
+  start choro delay = "5s" end
 end
 onBegin animation.segDrible do
-	start drible end
+  start drible end
 end
 onBegin animation.segPhoto do
-	start photo end
+  start photo end
 end
 onEnd animation do
 	stop choro end
