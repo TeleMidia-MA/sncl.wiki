@@ -5,7 +5,7 @@
   * [[Exemplo 2: Sincronizando um vídeo e uma imagem]]
   * [[Exemplo 3: Apresentando um vídeo em loop]]
   * ...
-* [[Exemplos completos]] usanso sNCL
+* [[Exemplos completos]] usando sNCL
   * [[Primeiro João | Primeiro-João---Intro]]
   * [[Operadores de Allen (macros)| Operadores-de-Allen]]
 * [[Sobre]]
