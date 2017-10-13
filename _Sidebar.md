@@ -14,5 +14,5 @@
       * [[Parte 11 - Efeitos de Transição (TransitionBase)  | Primeiro-João-Parte-11]]
       * [[Parte 12 - Navegação por Teclas  | Primeiro-João-Parte-12]]
       * [[Parte 13 - NCLua                 | Primeiro-João-Parte-13]]
-* ## [[Sobre Sncl | Sobre]]
+* ## [[Sobre sNCL | Sobre]]
 * ## [[To-Do | To-Do]]
