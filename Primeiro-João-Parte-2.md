@@ -85,6 +85,6 @@ onBegin animation.segPhoto do
   start photo end
 end
 onEnd animation do
-	stop choro end
+  stop choro end
 end
 ```
