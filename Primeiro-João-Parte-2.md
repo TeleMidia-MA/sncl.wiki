@@ -1,6 +1,8 @@
 # O elemento Link
 
-Em NCL, relacionamentos causais entre mídias são definidos pelo elemento \<link>, que é declarado dentro do elemento \<body>.  Um \<link>, porém, é apenas uma instância de uma relação, definida pelo elemento \<causalConnector>, declarado dentro do \<head>.  O código abaixo exemplifica um \<link> que informa: que ao começar a mídia "animation", a mídia "choro" deve ser iniciada depois de 5s.
+Em NCL, relacionamentos causais entre mídias são definidos pelo elemento \<link>, que é declarado dentro do elemento \<body>.  Um \<link>, porém, é apenas uma instância de uma relação, definida pelo elemento \<causalConnector>, declarado dentro do \<head>.
+
+O código abaixo exemplifica um \<link> que informa: que ao começar a mídia "animation", a mídia "choro" deve ser iniciada depois de 5s.
 
 ``` HTML
 <body>
