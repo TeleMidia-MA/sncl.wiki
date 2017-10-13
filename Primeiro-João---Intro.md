@@ -1,6 +1,8 @@
-No livro [Programando em NCL](), a linguagem é introduzida a partir de uma aplicação desenvolvida incrementalmente ao decorrer do livro.
+No livro [Programando em NCL](), a linguagem NCL é introduzida a partir de uma aplicação desenvolvida incrementalmente ao decorrer do livro, chamada "Primeiro João".
 
-Essa parte da wiki de sncl apresenta a mesma aplicação em sncl, enquanto mostrando as principais diferenças entre as linguagens.
+Essa parte da wiki de sncl apresenta a mesma aplicação em sncl, evidenciando as principais similaridades e diferenças entre as linguagens.
+
+Assim como no livro "Programando em NCL 3.0", a aplicação do "Primeiro João" será desenvolvida incrementalmente, seguindo os seguintes passos:
 
 * [[Parte 1 - Mídia                   | Primeiro-João-Parte-1]]
 * [[Parte 2 - Link                    | Primeiro-João-Parte-2]]
@@ -16,6 +18,3 @@ Essa parte da wiki de sncl apresenta a mesma aplicação em sncl, enquanto mostr
 * [[Parte 12 - Navegação por Teclas   | Primeiro-João-Parte-12]]
 * [[Parte 13 - NCLua                  | Primeiro-João-Parte-13]]
 * [[Parte 14 - Macros                 | Primeiro-João-Parte-14]]
-
-
-
