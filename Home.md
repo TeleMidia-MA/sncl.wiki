@@ -4,8 +4,8 @@
   * [[Exemplo 1: Olá mundo]]
   * [[Exemplo 2: Sincronizando um vídeo e uma imagem]]
   * [[Exemplo 3: Apresentando um vídeo em loop]]
-  * ...
   * [[Exemplo 4: Macros | Macros]]
+  * ...
 * **Exemplos usando sNCL**
   * [[Primeiro João | Primeiro-João---Intro]]
   * [[Operadores de Allen (macros)| Operadores-de-Allen]]
