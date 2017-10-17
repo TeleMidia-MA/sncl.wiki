@@ -1,4 +1,4 @@
-**ola-mundo.sncl**
+**sncl/spec/ola-mundo.sncl**
 ``` Lua
 port pBody imagem-ola-mundo
 
