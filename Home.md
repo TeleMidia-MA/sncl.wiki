@@ -6,6 +6,7 @@
   * [[Exemplo 3: Apresentando um vídeo em loop]]
   * Exemplo 4: Macros
     * [[Slideshow | macro-slideshow]]
+    * [[Slideshow com Botões | macro-slideshow-buttons]]
   * ...
 * **Exemplos usando sNCL**
   * [[Primeiro João | Primeiro-João---Intro]]
