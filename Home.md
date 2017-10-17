@@ -4,7 +4,7 @@
   * [[Exemplo 1: Olá mundo]]
   * [[Exemplo 2: Sincronizando um vídeo e uma imagem]]
   * [[Exemplo 3: Apresentando um vídeo em loop]]
-  * [[Exemplo 4: Macros | Macros]]
+  * Exemplo 4: Macros
     * [[Slideshow | macro-slideshow]]
   * ...
 * **Exemplos usando sNCL**
