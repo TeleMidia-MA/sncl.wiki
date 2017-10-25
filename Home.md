@@ -1,12 +1,6 @@
 # Welcome to the sncl wiki!
 
-* **sNCL Tutorial**
-  * [[Exemplo 1: Olá mundo]]
-  * [[Exemplo 2: Sincronizando um vídeo e uma imagem]]
-  * [[Exemplo 3: Apresentando um vídeo em loop]]
-  * Exemplo 4: [[Slideshow | macro-slideshow]] (macro)
-  * Exemplo 5: [[Slideshow com Botões | macro-slideshow-buttons]] (macro)
-  * ...
+See: [[http://sncl.readthedocs.org]]
 * **Exemplos usando sNCL**
   * [[Primeiro João | Primeiro-João---Intro]]
   * [[Operadores de Allen (usando macros)| Operadores-de-Allen]]
